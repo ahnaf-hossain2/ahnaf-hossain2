@@ -1,10 +1,27 @@
 <img width="2000" height="600" alt="Black and  White Gradient Personal LinkedIn Banner" src="https://github.com/user-attachments/assets/63f454d4-46f5-4d4b-bbaf-41203c438662" />
 
 
-<h2 align="left">Hi👋, I’m MD Ahnaf Hossain, but you can call me Ahnaf. I’m a Computer Science and Engineering student from Dhaka, Bangladesh. I’m passionate about programming and problem-solving, with experience in Python, C++, C#, Java, Front and Back-end development etc.
+# Hi, I'm Ahnaf!
 
-Outside of academics, I enjoy playing badminton 🏸, commuting, watching documentaries, and working on personal projects. My dream is to star my own startup and do remote job's. 😌
-</h2>
+I'm a Computer Science and Engineering student passionate about software development, problem-solving, and building practical applications.
+
+### What I'm Currently Learning
+- Python Development
+- Data Structures & Algorithms
+- Software Engineering
+- Data Science and Machine Learning
+
+### Technologies & Tools
+- **Languages:** Python, C++, JavaScript
+- **Web:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+
+### Featured Projects
+- TaskFlow – Python Client-Server Task Management System
+- Image Resizer – Python Image Processing Utility
+- Journey Calculator – Web-based Calculation Application
+
+I'm continuously learning and building projects to strengthen my software development skills.
 
 ###
 
