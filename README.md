@@ -9,7 +9,7 @@
   <img src="https://github.com/shahidazam2020-oss/shahidazam2020-oss/blob/main/header.svg/header.svg"/>
 </div>
 <div align="center">
-  <img src="https://github.com/shahidazam2020-oss/shahidazam2020-oss/blob/main/header.svg/ai-specialization.svg"/>
+  <img src="https://raw.githubusercontent.com/ahnaf-hossain2/ahnaf-hossain2/main/assets/github-stats.svg" alt="Ahnaf's automatically updated GitHub statistics" width="100%"/>
 </div>
 
 
