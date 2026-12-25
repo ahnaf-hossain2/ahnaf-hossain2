@@ -110,13 +110,37 @@ I'm continuously learning and building projects to strengthen my software develo
 
 ###
 
-<!-- <br clear="both">
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahnaf-hossain2&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true&custom_title=Ahnaf%20Hossain's%20GitHub%20Stats" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ahnaf-hossain2&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=10&theme=dracula&hide_border=true" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=ahnaf-hossain2&locale=en&mode=daily&theme=dracula&hide_border=true&border_radius=10" height="200" alt="streak graph"  />
-</div> -->
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ahnaf-hossain2&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ahnaf-hossain2&theme=github-dark&mode=dark" width="49%" alt="Mewtu GitHub statistics" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ahnaf-hossain2&theme=github-dark&mode=dark" />
+  <img src="https://www.gitskins.com/api/section/stack?username=ahnaf-hossain2&theme=github-dark&mode=dark" width="49%" alt="Most used languages" />
+</picture>
+
+<br/><br/>
+
+<h3>MEWTU CONTRIBUTION TRAIL</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=ahnaf-hossain2&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ahnaf-hossain2&theme=github-dark&mode=dark" />
+  <img alt="Baddie GitHub contribution snake" src="https://www.gitskins.com/api/section/heatmap?username=ahnaf-hossain2&theme=github-dark&mode=dark" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ahnaf-hossain2&theme=default&hide_border=true&background=FFF8EF&ring=743C91&fire=A66CCD&currStreakLabel=743C91&sideLabels=3D0F3F&dates=743C91" />
+  <img src="https://streak-stats.demolab.com?user=ahnaf-hossain2&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" width="75%" alt="GitHub contribution streak" />
+</picture>
+
+</div>
+
 
 ###
 
