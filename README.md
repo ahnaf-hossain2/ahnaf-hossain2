@@ -103,6 +103,13 @@ I'm continuously learning and building projects to strengthen my software develo
 
 ###
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ahnaf-hossain2&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175344820%3Fu%3D7bf1ed9a1905a518330f19dc1629031724983235%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=ahnaf-hossain2&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F175344820%3Fu%3D7bf1ed9a1905a518330f19dc1629031724983235%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of MD Ahnaf Hossain's projects" />
+</picture>
+
+###
+
 <br clear="both">
 
 <div align="center">
