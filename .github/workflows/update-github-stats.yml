@@ -40,3 +40,5 @@ jobs:
             git commit -m "chore: update GitHub stats SVG"
             git push
           fi
+
+# Triggered by a workflow-file update to refresh the stats.
