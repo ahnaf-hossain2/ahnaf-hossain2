@@ -1,13 +1,5 @@
 <img width="2000" height="600" alt="Black and  White Gradient Personal LinkedIn Banner" src="https://github.com/user-attachments/assets/63f454d4-46f5-4d4b-bbaf-41203c438662" />
 
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00D9FF?style=flat&labelColor=555555" alt="Status Online">
-  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-7C3AED?style=flat&labelColor=555555" alt="Always Learning">
-</div>
-
-<div align="center">
-  <img src="https://github.com/shahidazam2020-oss/shahidazam2020-oss/blob/main/header.svg/header.svg"/>
-</div>
 <div align="center">
   <img src="https://raw.githubusercontent.com/ahnaf-hossain2/ahnaf-hossain2/main/assets/github-stats.svg" alt="Ahnaf's automatically updated GitHub statistics" width="100%"/>
 </div>
